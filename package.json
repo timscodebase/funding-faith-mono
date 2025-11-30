@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "funding-faith",
   "private": true,
   "scripts": {
     "build": "turbo run build",
