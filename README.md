@@ -1,3 +1,6 @@
+# funding-faith-mono
+Funding Faith mono repo
+
 # Turborepo starter
 
 This Turborepo starter is maintained by the Turborepo core team.
